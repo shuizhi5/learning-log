@@ -3,300 +3,300 @@
   "no": 1,
   "title": "了解大语言模型 · Python入门",
   "day": "1",
-  "chars": 573
+  "chars": 568
  },
  {
   "no": 2,
   "title": "python基础知识与命名规范 · 运算符与模块",
   "day": "2",
-  "chars": 22084
+  "chars": 22040
  },
  {
   "no": 3,
   "title": "字符串类型 · 列表",
   "day": "3",
-  "chars": 24608
+  "chars": 24530
  },
  {
   "no": 4,
   "title": "元组 · 字典",
   "day": "4",
-  "chars": 13893
+  "chars": 13827
  },
  {
   "no": 5,
   "title": "控制语句",
   "day": "5",
-  "chars": 8419
+  "chars": 8353
  },
  {
   "no": 6,
   "title": "函数和内存分析",
   "day": "6",
-  "chars": 11446
+  "chars": 11380
  },
  {
   "no": 7,
   "title": "面向对象",
   "day": "7",
-  "chars": 24627
+  "chars": 24471
  },
  {
   "no": 8,
   "title": "异常机制",
   "day": "8",
-  "chars": 7819
+  "chars": 7731
  },
  {
   "no": 9,
   "title": "模块 · 数据库“第一天”",
   "day": "9",
-  "chars": 24570
+  "chars": 24373
  },
  {
   "no": 10,
   "title": "数据库“第二天”",
   "day": "10",
-  "chars": 18996
+  "chars": 18854
  },
  {
   "no": 11,
   "title": "后端服务开发FastAPI",
   "day": "11",
-  "chars": 4976
+  "chars": 4885
  },
  {
   "no": 12,
   "title": "后端服务开发FastAPI",
   "day": "12",
-  "chars": 17027
+  "chars": 16938
  },
  {
   "no": 13,
   "title": "后端服务开发FastAPI",
   "day": "13",
-  "chars": 14723
+  "chars": 14521
  },
  {
   "no": 14,
   "title": "后端服务开发FastAPI",
   "day": "14",
-  "chars": 5557
+  "chars": 5470
  },
  {
   "no": 15,
   "title": "后端服务开发FastAPI · Coze平台实战",
   "day": "15",
-  "chars": 9578
+  "chars": 9440
  },
  {
   "no": 16,
   "title": "Coze平台实战",
   "day": "16",
-  "chars": 9810
+  "chars": 9755
  },
  {
   "no": 17,
   "title": "Coze平台实战",
   "day": "17",
-  "chars": 12607
+  "chars": 12540
  },
  {
   "no": 18,
   "title": "Coze平台实战 · 大模型理论基础",
   "day": "18",
-  "chars": 12624
+  "chars": 12467
  },
  {
   "no": 19,
   "title": "大模型理论基础",
   "day": "19",
-  "chars": 16222
+  "chars": 16128
  },
  {
   "no": 20,
   "title": "大模型提示词工程",
   "day": "20",
-  "chars": 13764
+  "chars": 13678
  },
  {
   "no": 21,
   "title": "大模型提示词工程 · 向量数据库对比与选型",
   "day": "21",
-  "chars": 14862
+  "chars": 14642
  },
  {
   "no": 22,
   "title": "向量数据库对比与选型",
   "day": "22",
-  "chars": 13369
+  "chars": 13259
  },
  {
   "no": 23,
   "title": "向量数据库对比与选型",
   "day": "23",
-  "chars": 13805
+  "chars": 13686
  },
  {
   "no": 24,
   "title": "NoSQL数据库_ES",
   "day": "24",
-  "chars": 12622
+  "chars": 12497
  },
  {
   "no": 25,
   "title": "NoSQL数据库_ES · RAG基础理论",
   "day": "25",
-  "chars": 16317
+  "chars": 16065
  },
  {
   "no": 26,
   "title": "RAG端到端快速体验 · 企业级问答系统",
   "day": "26",
-  "chars": 26426
+  "chars": 26326
  },
  {
   "no": 27,
   "title": "企业级问答系统",
   "day": "27",
-  "chars": 19018
+  "chars": 18933
  },
  {
   "no": 28,
   "title": "企业级问答系统",
   "day": "28",
-  "chars": 22678
+  "chars": 22623
  },
  {
   "no": 29,
   "title": "企业级问答系统",
   "day": "29",
-  "chars": 27394
+  "chars": 27322
  },
  {
   "no": 30,
   "title": "企业级问答系统",
   "day": "30",
-  "chars": 10797
+  "chars": 10742
  },
  {
   "no": 31,
   "title": "企业级问答系统 · AI agent概念和应用场景",
   "day": "31",
-  "chars": 4864
+  "chars": 4748
  },
  {
   "no": 32,
   "title": "AI agent概念和应用场景 · Agent工具系统",
   "day": "32",
-  "chars": 21787
+  "chars": 21488
  },
  {
   "no": 33,
   "title": "Agent工具系统 · Agent框架",
   "day": "33",
-  "chars": 19844
+  "chars": 19585
  },
  {
   "no": 34,
   "title": "Agent框架",
   "day": "34",
-  "chars": 16240
+  "chars": 16036
  },
  {
   "no": 35,
   "title": "Agent框架",
   "day": "35",
-  "chars": 17528
+  "chars": 17317
  },
  {
   "no": 36,
   "title": "Agent框架",
   "day": "36",
-  "chars": 19462
+  "chars": 19291
  },
  {
   "no": 37,
   "title": "Agent框架",
   "day": "37",
-  "chars": 26343
+  "chars": 25995
  },
  {
   "no": 38,
   "title": "Agent框架",
   "day": "38",
-  "chars": 29696
+  "chars": 29431
  },
  {
   "no": 39,
   "title": "Agent框架",
   "day": "39",
-  "chars": 26099
+  "chars": 25853
  },
  {
   "no": 40,
   "title": "Agent框架",
   "day": "40",
-  "chars": 26183
+  "chars": 26009
  },
  {
   "no": 41,
   "title": "Agent框架 · MCP工具开发",
   "day": "41",
-  "chars": 25617
+  "chars": 25398
  },
  {
   "no": 42,
   "title": "MCP工具开发 · 手摸手彻底掌握 Agent Skills",
   "day": "42",
-  "chars": 13826
+  "chars": 13716
  },
  {
   "no": 43,
   "title": "大模型高效微调与对齐技术",
   "day": "46",
-  "chars": 6460
+  "chars": 6357
  },
  {
   "no": 44,
   "title": "大模型高效微调与对齐技术",
   "day": "47",
-  "chars": 12646
+  "chars": 12468
  },
  {
   "no": 45,
   "title": "大模型高效微调与对齐技术",
   "day": "48",
-  "chars": 16828
+  "chars": 16635
  },
  {
   "no": 46,
   "title": "大模型高效微调与对齐技术 · ⼤数据处理 Spark 概述",
   "day": "49",
-  "chars": 3537
+  "chars": 3439
  },
  {
   "no": 47,
   "title": "小龙虾OpenClaw",
   "day": "61",
-  "chars": 10845
+  "chars": 10663
  },
  {
   "no": 48,
   "title": "小龙虾OpenClaw · Hermes-Agent",
   "day": "62",
-  "chars": 17697
+  "chars": 17554
  },
  {
   "no": 49,
   "title": "Vibe Coding实践",
   "day": "63",
-  "chars": 14050
+  "chars": 13852
  },
  {
   "no": 50,
   "title": "Vibe Coding实践",
   "day": "64",
-  "chars": 4542
+  "chars": 4422
  }
 ]
